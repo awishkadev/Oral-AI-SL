@@ -1,0 +1,18 @@
+# model weights (too large for GitHub; see README for the download link)
+*.pth
+*.pt
+*.zip
+
+# patient/clinical data and dataset images (restricted-access dataset, do not publish)
+data/
+images/
+dataset/
+corrections_log.csv
+
+# python / editor
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.ipynb_checkpoints/
