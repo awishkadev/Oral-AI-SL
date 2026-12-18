@@ -1,0 +1,30 @@
+{
+  "captions": {
+    "Healthy": {
+      "en": "No suspicious lesion pattern detected.",
+      "si": "සැක සහිත තුවාල රටාවක් හඳුනාගත නොහැකි විය."
+    },
+    "Benign": {
+      "en": "Pattern consistent with a benign lesion.",
+      "si": "අහිතකර නොවන (benign) තුවාලයක රටාවකට අනුකූලයි."
+    },
+    "OPMD": {
+      "en": "Pattern suggests an oral potentially malignant disorder. Clinical review advised.",
+      "si": "මුඛයේ පිළිකාවක් බවට පත්වීමට හැකි තත්ත්වයක (OPMD) රටාවක් පෙන්වයි. වෛද්‍ය පරීක්ෂණයක් නිර්දේශ කරයි."
+    },
+    "OCA": {
+      "en": "Pattern suggests possible oral cancer. Urgent specialist referral advised.",
+      "si": "මුඛ පිළිකාවක් විය හැකි රටාවක් පෙන්වයි. විශේෂඥ වෛද්‍යවරයකු වෙත හදිසි යොමු කිරීමක් නිර්දේශ කරයි."
+    }
+  },
+  "ui": {
+    "disclaimer": {
+      "en": "Decision-support tool only. Results must be reviewed by a qualified clinician.",
+      "si": "මෙය තීරණ සහාය මෙවලමක් පමණි. ප්‍රතිඵල සුදුසුකම්ලත් වෛද්‍යවරයකු විසින් සමාලෝචනය කළ යුතුය."
+    },
+    "heatmap_note": {
+      "en": "Highlighted region is indicative only, not proof of the AI's reasoning.",
+      "si": "ඉස්මතු කළ ප්‍රදේශය දර්ශකයක් පමණි, AI ගේ තර්කනයට සාක්ෂියක් නොවේ."
+    }
+  }
+}
